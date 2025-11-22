@@ -1,0 +1,61 @@
+body {
+    background-color: #282828;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container {
+    border: 1px solid #aaaaaa;
+    width: 500px;
+    min-height: 300px;
+    border-radius: 10px;
+    margin: 10%;
+    padding: 10px;
+    color: #fff;
+}
+
+#tag-input {
+    background-color: transparent;
+    border: none;
+
+}
+
+#tag-input:focus {
+    outline: none;
+    color: inherit;
+}
+
+#tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    .tag {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-radius: 1rem;
+        padding: 4px 8px;
+        background-color: #848484;
+    }
+}
+
+.close-btn{
+    cursor: pointer;
+}
+
+.light{
+    background-color: #fff;
+    color: black;
+}
+
+.dark{
+    background-color: black;
+    color: #fff;
+}
+
+#container1{
+    padding: 1 rem;
+    width:300px;
+    height: 200px;
+    margin: 10% auto;
+}
